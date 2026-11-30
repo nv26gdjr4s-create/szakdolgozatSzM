@@ -1,0 +1,15 @@
+{
+  "isin": "DE0001135226",
+  "nev": "4.75% Federal bond 2003 (2034)",
+  "tipus": "30-year Federal bond",
+  "kibocsatas_datuma": "29.01.2003",
+  "kibocsatasi_volumen": "24,500,000,000 €",
+  "kupon_szazalek": "4.75",
+  "kamatfizetes": "annually",
+  "kamatozas_kezdete": "31. Januar 2003",
+  "elso_kamatfizetes": "04. Juli 2004",
+  "lejarat": "04.07.2034",
+  "kamatszamitas": "actual/actual (ICMA)",
+  "forras": "https://www.deutsche-finanzagentur.de/en/federal-securities/factsheet/isin/DE0001135226",
+  "letoltve": "2026-10-11"
+}

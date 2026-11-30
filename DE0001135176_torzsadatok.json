@@ -1,0 +1,15 @@
+{
+  "isin": "DE0001135176",
+  "nev": "5.50% Federal bond 2000 (2031)",
+  "tipus": "30-year Federal bond",
+  "kibocsatas_datuma": "25.10.2000",
+  "kibocsatasi_volumen": "21,500,000,000 €",
+  "kupon_szazalek": "5.50",
+  "kamatfizetes": "annually",
+  "kamatozas_kezdete": "27. Oktober 2000",
+  "elso_kamatfizetes": "04. Januar 2002",
+  "lejarat": "04.01.2031",
+  "kamatszamitas": "actual/actual (ICMA)",
+  "forras": "https://www.deutsche-finanzagentur.de/en/federal-securities/factsheet/isin/DE0001135176",
+  "letoltve": "2026-10-11"
+}

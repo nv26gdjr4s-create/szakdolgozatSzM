@@ -1,0 +1,15 @@
+{
+  "isin": "DE0001135325",
+  "nev": "4.25% Federal bond 2007 (2039)",
+  "tipus": "30-year Federal bond",
+  "kibocsatas_datuma": "24.01.2007",
+  "kibocsatasi_volumen": "19,250,000,000 €",
+  "kupon_szazalek": "4.25",
+  "kamatfizetes": "annually",
+  "kamatozas_kezdete": "26. Januar 2007",
+  "elso_kamatfizetes": "04. Juli 2008",
+  "lejarat": "04.07.2039",
+  "kamatszamitas": "actual/actual (ICMA)",
+  "forras": "https://www.deutsche-finanzagentur.de/en/federal-securities/factsheet/isin/DE0001135325",
+  "letoltve": "2026-10-11"
+}

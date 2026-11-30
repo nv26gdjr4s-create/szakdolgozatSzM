@@ -1,0 +1,15 @@
+{
+  "isin": "DE0001135481",
+  "nev": "2.50% Federal bond 2012 (2044)",
+  "tipus": "30-year Federal bond",
+  "kibocsatas_datuma": "25.04.2012",
+  "kibocsatasi_volumen": "34,500,000,000 €",
+  "kupon_szazalek": "2.50",
+  "kamatfizetes": "annually",
+  "kamatozas_kezdete": "27. April 2012",
+  "elso_kamatfizetes": "04. Juli 2013",
+  "lejarat": "04.07.2044",
+  "kamatszamitas": "actual/actual (ICMA)",
+  "forras": "https://www.deutsche-finanzagentur.de/en/federal-securities/factsheet/isin/DE0001135481",
+  "letoltve": "2026-10-11"
+}
